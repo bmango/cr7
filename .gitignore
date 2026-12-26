@@ -1,0 +1,97 @@
+# Ignore configuration files that may contain sensitive information.
+sites/*/settings*.php
+
+# Ignore paths that contain user-generated content.
+sites/*/files
+sites/*/private
+
+*.sql
+*.gzip
+*.tar
+*.tar.gz
+*.patch
+php.ini
+/tmp
+/themes
+/includes
+/misc
+/modules
+/home
+/scripts
+/sites/default/files/*
+/.well-known
+hacks and patches.txt
+info.php
+sites/all/libraries/stripe-php
+
+# ddev
+# Ignore everything in .ddev
+.ddev/*
+.ddev/
+.well-known
+
+.idea
+*.Identifier
+cron*.sh
+
+# Ignore paths that may contain user-generated content
+/web/sites/*/public
+/web/sites/*/private
+/web/sites/*/files-public
+/web/sites/*/files-private
+/web/private:
+
+# Ignore paths that may contain temporary files
+/web/sites/*/translations
+/web/sites/*/tmp
+/web/sites/*/cache
+/web/sites/default/files/css
+/web/sites/default/files/js
+
+# Ignore drupal core (if not versioning drupal sources)
+/web/vendor
+/web/core
+/web/modules/README.txt
+/web/profiles/README.txt
+/web/sites/default/files/php/twig
+/web/sites/development.services.yml
+/web/sites/example.settings.local.php
+/web/sites/example.sites.php
+/web/sites/README.txt
+/web/themes/README.txt
+/web/.csslintrc
+/web/.editorconfig
+/web/.eslintignore
+/web/.eslintrc.json
+/web/.gitattributes
+/web/.htaccess
+/web/.ht.router.php
+/web/autoload.php
+/web/composer.json
+/web/composer.lock
+/web/example.gitignore
+/web/index.php
+/web/INSTALL.txt
+/web/LICENSE.txt
+/web/README.txt
+/web/robots.txt
+/web/update.php
+/web/web.config
+
+# Ignore vendor dependencies and scripts
+/vendor
+/composer.phar
+/composer
+/robo.phar
+/robo
+/drush.phar
+/drush
+/drupal.phar
+/drupal
+
+# Ignore OS specific files
+.DS_Store
+
+/web/google*html
+/web/sites/default/files/civicrm/ext/com.drastikbydesign.stripe/vendor/stripe/stripe-php/README.md
+
