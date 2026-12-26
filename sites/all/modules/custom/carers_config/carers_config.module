@@ -1,0 +1,8 @@
+<?php
+
+/**
+ * @file
+ * Code for the carers_config feature.
+ */
+
+include_once 'carers_config.features.inc';
