@@ -23,6 +23,7 @@ php.ini
 hacks and patches.txt
 info.php
 sites/all/libraries/stripe-php
+sites/all/themes/cr/gulpfile.js
 
 # ddev
 # Ignore everything in .ddev
