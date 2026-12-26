@@ -1,0 +1,49 @@
+adminimal	content	system	main
+adminimal	content_after	masquerade	masquerade
+adminimal	dashboard_inactive	search	form
+adminimal	dashboard_inactive	node	recent
+adminimal	dashboard_inactive	user	new
+adminimal	dashboard_inactive	user	online
+adminimal	dashboard_inactive	comment	recent
+adminimal	help	system	help
+bartik	content	system	main
+bartik	content	block	26
+bartik	footer	devel_node_access	dna_node
+bartik	footer	system	powered-by
+bartik	help	system	help
+bartik	sidebar_first	search	form
+bartik	sidebar_first	user	login
+bartik	sidebar_first	system	navigation
+bootstrap	content	system	main
+bootstrap	footer	devel_node_access	dna_node
+bootstrap	footer	system	powered-by
+bootstrap	help	system	help
+bootstrap	sidebar_first	search	form
+bootstrap	sidebar_first	system	navigation
+bootstrap	sidebar_first	user	login
+cr		context_ui	editor
+cr		context_ui	devel
+cr		devel	execute_php
+cr		devel	switch_user
+cr	content	block	23	<front>
+cr	content	system	main
+cr	content	views	agency_memberships-block_1	agency-membership
+cr	footer	ajax_contact	contact_form
+cr	footer	block	8
+cr	footer	block	21
+cr	footer	block	25
+cr	footer	block	20
+cr	footer	formblock	contact_site
+cr	footer	masquerade	masquerade
+cr	header	block	18	<front>
+cr	highlighted	block	3	node/add/job\ncarer-employer/register\nemployer-membership\ncart\ncheckout
+cr	highlighted	system	help
+cr	navigation	cr	greeting
+seven	content	system	main
+seven	content	user	login
+seven	dashboard_inactive	user	online
+seven	dashboard_inactive	comment	recent
+seven	dashboard_main	node	recent
+seven	dashboard_sidebar	search	form
+seven	dashboard_sidebar	user	new
+seven	help	system	help

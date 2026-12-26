@@ -1,0 +1,12 @@
+anonymous user	0
+authenticated user	0
+administrator	1
+employer	51
+carer	48
+agency	0
+employer active	2
+editor	0
+carer active	48
+agency bronze	0
+agency silver	0
+agency gold	0

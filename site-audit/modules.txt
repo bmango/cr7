@@ -1,0 +1,203 @@
+ Package                      Name                                                           Type    Version              
+ Access control               Node view permissions (node_view_permissions)                  Module  7.x-1.6              
+ Access control               Roles for menu (roles_for_menu)                                Module  7.x-1.1              
+ Administration               Administration menu (admin_menu)                               Module  7.x-3.0-rc6          
+ Administration               Administration menu Toolbar style (admin_menu_toolbar)         Module  7.x-3.0-rc6          
+ Administration               Administration views (admin_views)                             Module  7.x-1.6              
+ Administration               Front Page (front_page)                                        Module  7.x-2.4              
+ Administration               Menu Expanded (menu_expanded)                                  Module  7.x-1.0-beta1        
+ Administration               Module filter (module_filter)                                  Module  7.x-2.2              
+ Chaos tool suite             Chaos tools (ctools)                                           Module  7.x-1.15             
+ Chaos tool suite             Custom content panes (ctools_custom_content)                   Module  7.x-1.15             
+ Chaos tool suite             Page manager (page_manager)                                    Module  7.x-1.15             
+ Chaos tool suite             Views content panes (views_content)                            Module  7.x-1.15             
+ Commerce                     Cart (commerce_cart)                                           Module  7.x-1.13+38-dev      
+ Commerce                     Checkout (commerce_checkout)                                   Module  7.x-1.13+38-dev      
+ Commerce                     Commerce (commerce)                                            Module  7.x-1.13+38-dev      
+ Commerce                     Commerce UI (commerce_ui)                                      Module  7.x-1.13+38-dev      
+ Commerce                     Customer (commerce_customer)                                   Module  7.x-1.13+38-dev      
+ Commerce                     Customer UI (commerce_customer_ui)                             Module  7.x-1.13+38-dev      
+ Commerce                     Line Item (commerce_line_item)                                 Module  7.x-1.13+38-dev      
+ Commerce                     Line Item UI (commerce_line_item_ui)                           Module  7.x-1.13+38-dev      
+ Commerce                     Order (commerce_order)                                         Module  7.x-1.13+38-dev      
+ Commerce                     Order UI (commerce_order_ui)                                   Module  7.x-1.13+38-dev      
+ Commerce                     Payment (commerce_payment)                                     Module  7.x-1.13+38-dev      
+ Commerce                     Payment UI (commerce_payment_ui)                               Module  7.x-1.13+38-dev      
+ Commerce                     Price (commerce_price)                                         Module  7.x-1.13+38-dev      
+ Commerce                     Product (commerce_product)                                     Module  7.x-1.13+38-dev      
+ Commerce                     Product Pricing (commerce_product_pricing)                     Module  7.x-1.13+38-dev      
+ Commerce                     Product Pricing UI (commerce_product_pricing_ui)               Module  7.x-1.13+38-dev      
+ Commerce                     Product Reference (commerce_product_reference)                 Module  7.x-1.13+38-dev      
+ Commerce                     Product UI (commerce_product_ui)                               Module  7.x-1.13+38-dev      
+ Commerce (contrib)           Commerce License (commerce_license)                            Module  7.x-1.3              
+ Commerce (contrib)           Commerce License Role (commerce_license_role)                  Module  7.x-1.3              
+ Commerce (contrib)           Commerce Stripe (commerce_stripe)                              Module  7.x-3.0-alpha1       
+ Configuration                Configuration Management (configuration)                       Module  7.x-2.0-alpha3       
+ Configuration                Configuration Management UI (configuration_ui)                 Module  7.x-2.0-alpha3       
+ Context                      Context (context)                                              Module  7.x-3.10             
+ Context                      Context UI (context_ui)                                        Module  7.x-3.10             
+ Core                         Block (block)                                                  Module  7.67                 
+ Core                         Comment (comment)                                              Module  7.67                 
+ Core                         Contact (contact)                                              Module  7.67                 
+ Core                         Contextual links (contextual)                                  Module  7.67                 
+ Core                         Dashboard (dashboard)                                          Module  7.67                 
+ Core                         Database logging (dblog)                                       Module  7.67                 
+ Core                         Field (field)                                                  Module  7.67                 
+ Core                         Field SQL storage (field_sql_storage)                          Module  7.67                 
+ Core                         Field UI (field_ui)                                            Module  7.67                 
+ Core                         File (file)                                                    Module  7.67                 
+ Core                         Filter (filter)                                                Module  7.67                 
+ Core                         Help (help)                                                    Module  7.67                 
+ Core                         Image (image)                                                  Module  7.67                 
+ Core                         List (list)                                                    Module  7.67                 
+ Core                         Menu (menu)                                                    Module  7.67                 
+ Core                         Node (node)                                                    Module  7.67                 
+ Core                         Number (number)                                                Module  7.67                 
+ Core                         Options (options)                                              Module  7.67                 
+ Core                         Path (path)                                                    Module  7.67                 
+ Core                         PHP filter (php)                                               Module  7.67                 
+ Core                         RDF (rdf)                                                      Module  7.67                 
+ Core                         Search (search)                                                Module  7.67                 
+ Core                         Shortcut (shortcut)                                            Module  7.67                 
+ Core                         System (system)                                                Module  7.67                 
+ Core                         Taxonomy (taxonomy)                                            Module  7.67                 
+ Core                         Text (text)                                                    Module  7.67                 
+ Core                         Update manager (update)                                        Module  7.67                 
+ Core                         User (user)                                                    Module  7.67                 
+ Core - alteration            Ajax Contact (ajax_contact)                                    Module  7.67                 
+ Date/Time                    Date (date)                                                    Module  7.x-2.10             
+ Date/Time                    Date API (date_api)                                            Module  7.x-2.10             
+ Date/Time                    Date Popup (date_popup)                                        Module  7.x-2.10             
+ Date/Time                    Date Views (date_views)                                        Module  7.x-2.10             
+ Development                  Devel (devel)                                                  Module  7.x-1.7              
+ Development                  Reroute emails (reroute_email)                                 Module  7.x-1.4              
+ Display Suite                Display Suite (ds)                                             Module  7.x-2.16             
+ Display Suite                Display Suite Bootstrap Layouts (ds_bootstrap_layouts)         Module  7.x-3.1              
+ Display Suite                Display Suite Extras (ds_extras)                               Module  7.x-2.16             
+ Display Suite                Display Suite Format (ds_format)                               Module  7.x-2.16             
+ Display Suite                Display Suite Forms (ds_forms)                                 Module  7.x-2.16             
+ Display Suite                Display Suite UI (ds_ui)                                       Module  7.x-2.16             
+ Entity                       Entity Bundle Plugin (entity_bundle_plugin)                    Module  7.x-1.0-beta2        
+ Example modules              Rules examples (rules_example)                                 Module  7.x-1.x-dev          
+ Features                     Features (features)                                            Module  7.x-2.11             
+ Features                     Membership (membership)                                        Module                       
+ Features                     Rules for Employers (rules_for_employers)                      Module                       
+ Features extra               FE Block (fe_block)                                            Module  7.x-1.0              
+ Features extra               FE Nodequeue (fe_nodequeue)                                    Module  7.x-1.0              
+ Fields                       Address Field (addressfield)                                   Module  7.x-1.3              
+ Fields                       Bootstrap fieldgroup (bootstrap_fieldgroup)                    Module  7.x-1.2              
+ Fields                       Email (email)                                                  Module  7.x-1.3              
+ Fields                       Entity Reference (entityreference)                             Module  7.x-1.5              
+ Fields                       Entity reference prepopulate (entityreference_prepopulate)     Module  7.x-1.7              
+ Fields                       Field Formatter Label (field_formatter_label)                  Module  7.x-1.0-beta1        
+ Fields                       Field Group (field_group)                                      Module  7.x-1.6              
+ Fields                       Field Hidden (field_hidden)                                    Module  7.x-1.8              
+ Fields                       Geofield (geofield)                                            Module  7.x-2.4              
+ Fields                       Inline Entity Form (inline_entity_form)                        Module  7.x-1.8              
+ Fields                       Link (link)                                                    Module  7.x-1.6              
+ Fields                       Markup (markup)                                                Module  7.x-1.2              
+ Fields                       Select (or other) (select_or_other)                            Module  7.x-2.22             
+ Filter                       simplehtmldom API (simplehtmldom)                              Module  7.x-1.12             
+ Flags                        Flag (flag)                                                    Module  7.x-3.9              
+ Flags                        Flag Bookmark (flag_bookmark)                                  Module  7.x-3.9              
+ jQuery Load                  jQuery AJAX Load (jquery_ajax_load)                            Module  7.x-1.4              
+ Mail                         Mail Logger (mail_logger)                                      Module  7.x-1.7              
+ Mail                         Mail System (mailsystem)                                       Module  7.x-3.0-alpha2       
+ Mail                         MailControl (mailcontrol)                                      Module  7.x-1.0              
+ Media                        IMCE (imce)                                                    Module  7.x-1.11             
+ Media                        IMCE for File Field (imce_filefield)                           Module  7.x-1.1              
+ Node Limit                   Node Limit (node_limit)                                        Module  7.x-1.0-alpha5       
+ Node Limit                   Node Limit Type (node_limit_type)                              Module  7.x-1.0-alpha5       
+ Node Limit                   Node Limit User of Role (node_limit_userofrole)                Module  7.x-1.0-alpha5       
+ Nodequeue                    Nodequeue (nodequeue)                                          Module  7.x-2.1              
+ Other                        'me' Aliases (me)                                              Module  7.x-1.4              
+ Other                        Automated Logout (autologout)                                  Module  7.x-4.5              
+ Other                        Automatic Nodetitles (auto_nodetitle)                          Module  7.x-1.0              
+ Other                        Background Images Formatter (bg_image_formatter)               Module  7.x-2.0-beta3        
+ Other                        Backup and Migrate (backup_migrate)                            Module  7.x-3.6              
+ Other                        Block Class (block_class)                                      Module  7.x-2.4              
+ Other                        Checklist API (checklistapi)                                   Module  7.x-1.2              
+ Other                        Contact permissions (contact_permissions)                      Module  7.x-1.0              
+ Other                        Diff (diff)                                                    Module  7.x-3.4              
+ Other                        Disable messages (disable_messages)                            Module  7.x-1.2              
+ Other                        Duration Formatter (duration_formatter)                        Module  7.x-1.0-beta1        
+ Other                        Entity API (entity)                                            Module  7.x-1.9              
+ Other                        Entity tokens (entity_token)                                   Module  7.x-1.9              
+ Other                        Environment indicator (environment_indicator)                  Module  7.x-2.9              
+ Other                        EU Cookie Compliance (eu_cookie_compliance)                    Module  7.x-1.28             
+ Other                        Field formatter settings API (field_formatter_settings)        Module  7.x-1.1              
+ Other                        Flat comments (flatcomments)                                   Module  7.x-2.0              
+ Other                        Font Awesome (fontawesome)                                     Module  7.x-2.9              
+ Other                        Geocoder (geocoder)                                            Module  7.x-1.4              
+ Other                        geoPHP (geophp)                                                Module  7.x-1.7              
+ Other                        HTML title (html_title)                                        Module  7.x-1.5              
+ Other                        IP Geolocation Views & Maps (ip_geoloc)                        Module  7.x-1.30             
+ Other                        Label Help (label_help)                                        Module  7.x-1.2              
+ Other                        Legal (legal)                                                  Module  7.x-1.10             
+ Other                        Libraries (libraries)                                          Module  7.x-2.5              
+ Other                        Login Destination (login_destination)                          Module  7.x-1.4              
+ Other                        LoginToboggan (logintoboggan)                                  Module  7.x-1.5              
+ Other                        LoginToboggan Rules Integration (logintoboggan_rules)          Module  7.x-1.5              
+ Other                        Masquerade (masquerade)                                        Module  7.x-1.0-rc7          
+ Other                        Menu Token (menu_token)                                        Module  7.x-1.0-beta7+18-dev 
+ Other                        Node buttons edit (node_buttons_edit)                          Module  7.x-1.0              
+ Other                        Pathauto (pathauto)                                            Module  7.x-1.3              
+ Other                        Profile2 (profile2)                                            Module  7.x-1.6              
+ Other                        Profile2 pages (profile2_page)                                 Module  7.x-1.6              
+ Other                        Profile2 Registration Path (profile2_regpath)                  Module  7.x-1.13             
+ Other                        Publish button (publish_button)                                Module  7.x-1.1              
+ Other                        String Overrides (stringoverrides)                             Module  7.x-1.8              
+ Other                        Tab Tamer (tabtamer)                                           Module  7.x-1.1              
+ Other                        Token (token)                                                  Module  7.x-1.7              
+ Other                        Token Filter (token_filter)                                    Module  7.x-1.1              
+ Other                        Transliteration (transliteration)                              Module  7.x-3.2              
+ Other                        Variable Email (variable_email)                                Module  7.x-1.0-alpha1       
+ Other                        X Autoload (xautoload)                                         Module  7.x-5.7              
+ Panels                       Panels (panels)                                                Module  7.x-3.9              
+ Panels                       Panels Bootstrap Layouts (panels_bootstrap_layouts)            Module  7.x-3.0              
+ Paragraphs                   Paragraphs (paragraphs)                                        Module  7.x-1.0-rc5          
+ Path management              Global Redirect (globalredirect)                               Module  7.x-1.6              
+ Payment                      Payment (payment)                                              Module  7.x-1.17             
+ Performance and scalability  Block Cache Alter (blockcache_alter)                           Module  7.x-1.1              
+ Rules                        Rules (rules)                                                  Module  7.x-2.12             
+ Rules                        Rules Scheduler (rules_scheduler)                              Module  7.x-2.12             
+ Rules                        Rules UI (rules_admin)                                         Module  7.x-2.12             
+ Rules                        Views Rules (views_rules)                                      Module  7.x-1.0              
+ SEO                          Metatag (metatag)                                              Module  7.x-1.25             
+ SEO                          Metatag: Views (metatag_views)                                 Module  7.x-1.25             
+ SEO                          SEO Checklist (seo_checklist)                                  Module  7.x-4.1              
+ Spam control                 CAPTCHA (captcha)                                              Module  7.x-1.5              
+ Spam control                 Honeypot (honeypot)                                            Module  7.x-1.25             
+ Statistics                   Google Analytics (googleanalytics)                             Module  7.x-2.6              
+ Taxonomy                     Taxonomy Manager (taxonomy_manager)                            Module  7.x-1.0              
+ Testing                      Features Extra test feature (features_extra_test)              Module  7.x-1.0              
+ Twitter Bootstrap Modal      Twitter Bootstrap Modal (twitter_bootstrap_modal)              Module  7.x-3.5              
+ Twitter Bootstrap Modal      Twitter Bootstrap Modal Block (twitter_bootstrap_modal_block)  Module  7.x-3.5              
+ User interface               CKEditor (ckeditor)                                            Module  7.x-1.18             
+ User interface               jQuery Update (jquery_update)                                  Module  7.x-3.0-alpha5       
+ User interface               Simplify (simplify)                                            Module  7.x-3.4              
+ UUID                         Universally Unique ID (uuid)                                   Module  7.x-1.3              
+ Variable                     Variable (variable)                                            Module  7.x-2.5              
+ Views                        Better Exposed Filters (better_exposed_filters)                Module  7.x-3.6              
+ Views                        Eva (eva)                                                      Module  7.x-1.4              
+ Views                        Views (views)                                                  Module  7.x-3.23             
+ Views                        Views block area (views_block_area)                            Module  7.x-1.2              
+ Views                        Views Bootstrap (views_bootstrap)                              Module  7.x-3.2              
+ Views                        Views Bulk Operations (views_bulk_operations)                  Module  7.x-3.5              
+ Views                        Views Conditional (views_conditional)                          Module  7.x-1.3              
+ Views                        Views Contextual Filters OR (views_contextual_filters_or)      Module  7.x-1.1              
+ Views                        Views Group Fields Plugin (viewsgroupfield)                    Module                       
+ Views                        Views Send (views_send)                                        Module  7.x-1.6              
+ Views                        Views Show Query (views_show_query)                            Module  7.x-1.0              
+ Views                        Views UI (views_ui)                                            Module  7.x-3.23             
+ WWU Modules                  WWU Rules Extensions (wwu_rules_extensions)                    Module                       
+ XML sitemap                  XML sitemap (xmlsitemap)                                       Module  7.x-2.6              
+ XML sitemap                  XML sitemap custom (xmlsitemap_custom)                         Module  7.x-2.6              
+ XML sitemap                  XML sitemap menu (xmlsitemap_menu)                             Module  7.x-2.6              
+ XML sitemap                  XML sitemap node (xmlsitemap_node)                             Module  7.x-2.6              
+ Core                         Bartik (bartik)                                                Theme   7.67                 
+ Core                         Seven (seven)                                                  Theme   7.67                 
+ Other                        Adminimal (adminimal)                                          Theme   7.x-1.26             
+ Other                        Bootstrap (bootstrap)                                          Theme   7.x-3.5              
+ Other                        Carers Register Theme (cr)                                     Theme                        
+

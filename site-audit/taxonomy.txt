@@ -1,0 +1,12 @@
+Tags	3
+Care type	6
+Job Status	6
+Job Hours	3
+Job Duties	14
+Countries	249
+Care Qualifications	4
+Languages	458
+License Category	3
+Availability	4
+Experience Length	5
+Website Section	3
